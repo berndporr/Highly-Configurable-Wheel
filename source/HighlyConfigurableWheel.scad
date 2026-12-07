@@ -62,7 +62,7 @@
 //   other flat tire material (such as rubber bands), jsut specify the its thickness. If you're not
 //   using any tire at all, set the tireCSDiameter to zero. 
 
-wheelWidth     = 6;    // The width (or thickness) of the wheel at the rim.
+wheelWidth     = 7;    // The width (or thickness) of the wheel at the rim.
 tireCSDiameter = 5;     // Cross-sectional diameter (CS) -- How thick is the tire rubber?
 tireID         = 55;    // Internal diameter (ID) -- How wide is the inside opening? 
 tireStretch    = 1.01;  // Circumferential stretch percentage (usually 1 + 0-5%, e.g. 1.02) -- How 
@@ -245,8 +245,8 @@ chamferOnly          = false; // Set to true to use chamfers (straight 45-degree
 
 hexbore              = false;      // Make the bore a hex shaft vs a circle 
 // 3F 25-tooth servo spline
-shaftDiameter        = 5.2;          // The diameter of the motor shaft
-shaftFlatDiameter    = 5.2;          // The diameter of the motor shaft at the flat, or shaftDiameter for no flat.
+shaftDiameter        = 5.8;          // The diameter of the motor shaft
+shaftFlatDiameter    = 5.8;          // The diameter of the motor shaft at the flat, or shaftDiameter for no flat.
 
 setScrewCount        = 0;          // The number of set screws/nuts to render, spaced evenly around the shaft 
 setScrewDiameter     = 2;          // The diameter of the set screw. 3 is the default for an M3 screw. 
@@ -263,7 +263,8 @@ servoNutTrap         = [4,1.6];    // Size [indiameter, depth] of servo arm capt
 
 outerNutTrap         = [12.5,0];   // Size [indiameter, depth] of a captive nut, or 0 (any) for none.
 
-counterBoreBottomThickness  = 2;   // The thickness of the counter bore's bottom
+shaftlength = 4;
+counterBoreBottomThickness  = wheelWidth - shaftlength;   // The thickness of the counter bore's bottom
 throughHoleDiameter         = 2.2; // The through hole diameter for the counter bore
 
 // Quality Parameters: 
