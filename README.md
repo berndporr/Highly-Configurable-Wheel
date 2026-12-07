@@ -147,7 +147,7 @@ The `hubZOffset` can be used to "sink" the hub into the wheel, and it defaults t
 
 To mount a servo motor, set `includeHub` to false, set `shaftDiameter` so that the hole will accommodate the servo horn screw and any bit that protrudes from the top of the servo horn. Then set the `servoHoleDiameter` to the size of your mounting hardware, and set `servoHoleDistance1` and `servoHoleDistance2` to the total distance between mounting holes on your servo (not the distance from the center). These sets of mounting holes will be rendered at 90 degree angles from one another. If you only want one set of holes, set one of the values to zero. Adjust the angle of all the holes to avoid openings in your wheel design if necessary using `servoArmRotation`.
 
-For servos with hollow shaft there are two parameters which fill the bottom of the shaft hole but leave a small hole for the screw which goes into the shaft.
+For servos with hollow shaft (such as Parallax' continuous servo) there are two parameters which fill the bottom of the shaft hole but leave a small hole for the screw which goes into the hollow shaft.
 
 - `includeHub`: Set to false to remove the hub and only include the shaft diameter hole.
 - `hubDiameter`: The diameter of the hub portion of the wheel
@@ -161,8 +161,8 @@ For servos with hollow shaft there are two parameters which fill the bottom of t
 - `baseFilletRadius`: The radius of the fillet (rounded part) between the hub and wheel.
 - `topFilletRadius`: The radius of the fillet (rounded part) at the top of the hub.
 - `chamferOnly`: Set to true to use chamfers (straight 45-degree angles) instead of fillets.
-- 'counterBoreBottomThickness': Height of the solid bottom filler of the shaft hole.
-- 'throughHoleDiameter': Hole in the solid bottom filler for the screw going into the servo shaft.
+- `counterBoreBottomThickness`: Height of the closed off part of the shaft hole.
+- `throughHoleDiameter`: Diameter of the screw hole in the closed off part of the shaft for the screw going into the hollow servo shaft.
 
 ## Quality Parameters 
 - `$fn`: Default quality for most circle parts.
