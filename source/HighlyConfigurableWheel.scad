@@ -62,9 +62,9 @@
 //   other flat tire material (such as rubber bands), jsut specify the its thickness. If you're not
 //   using any tire at all, set the tireCSDiameter to zero. 
 
-wheelWidth     = 5;    // The width (or thickness) of the wheel at the rim.
-tireCSDiameter = 4;     // Cross-sectional diameter (CS) -- How thick is the tire rubber?
-tireID         = 93;    // Internal diameter (ID) -- How wide is the inside opening? 
+wheelWidth     = 6;    // The width (or thickness) of the wheel at the rim.
+tireCSDiameter = 5;     // Cross-sectional diameter (CS) -- How thick is the tire rubber?
+tireID         = 55;    // Internal diameter (ID) -- How wide is the inside opening? 
 tireStretch    = 1.01;  // Circumferential stretch percentage (usually 1 + 0-5%, e.g. 1.02) -- How 
                         //   much do you want to stretch it to get it on? 
 
@@ -145,14 +145,14 @@ vaneOffset		= 1;			// Offset into wheel of vanes
 // 		 * v - Each knob is in the shape of a "v" protruding from the surface of the wheel, whose 
 // 				size is specified by knobSize
 
-treadStyle        = "squares";  // [none, cross, o-rings, v-grooves, squares, spheres, cylindersX, cylindersY, cylindersZ, spikes, slots, x, zigX, v]
+treadStyle        = "o-rings";  // [none, cross, o-rings, v-grooves, squares, spheres, cylindersX, cylindersY, cylindersZ, spikes, slots, x, zigX, v]
 knobSize          = [2,3,1];   // The size of each knob [across wheel, along the perimeter, prodruding]
                                   //   or for v-grooves, [angle, depth, ignored]
 radialTreadSets   = 20;           // How many sets of treads to render around the wheel (2 rows per set).
 numberOfKnobs     = 5;            // The number of knobs to render per row. 
 staggerOffset     = 1;            // A distance to offset the staggered rows. 
 lineThickness     = 5;            // The line thickness for "drawn" styles, such as "x" and "zigX"
-maxTires          = 3;            // For o-rings/v-grooves, the maximum number of tires per wheel
+maxTires          = 1;            // For o-rings/v-grooves, the maximum number of tires per wheel
 spaceBetweenTires = 2;            // For o-rings/v-grooves, the space between each tire, if more than one 
 
 // Spoke-related Parameters:
@@ -238,17 +238,18 @@ chamferOnly          = false; // Set to true to use chamfers (straight 45-degree
 //   can drive a bolt much like the large gear on Wade's Extruder. (This feature is inspired by that 
 //   design.)
 //      Use servoNutTrap to create nut traps for bolts used to mount the wheel onto servo arms. This 
-//   feature was suggested by AUGuru. 
-
-counterBoreBottomThickness  = 2;   // The thickness of the counter bore's bottom
-throughHoleDiameter         = 2.2; // The through hole diameter for the counter bore
+//   feature was suggested by AUGuru.
+//   You can add counter bore holes in order to mount wheels on shafts with a thread
+//   and as with Parallax Linear Rotation servos they have hollow shafts so a small
+//   through hole allows for a screw going into the axis.
 
 hexbore              = false;      // Make the bore a hex shaft vs a circle 
-shaftDiameter        = 5.2;          // The diameter of the motor shaft
-shaftFlatDiameter    = 5.2;          // The diameter of the motor shaft at the flat, or shaftDiameter for no flat.
+// 3F 25-tooth servo spline
+shaftDiameter        = 5.0;          // The diameter of the motor shaft
+shaftFlatDiameter    = 5.0;          // The diameter of the motor shaft at the flat, or shaftDiameter for no flat.
 
-setScrewCount        = 1;          // The number of set screws/nuts to render, spaced evenly around the shaft 
-setScrewDiameter     = 3;          // The diameter of the set screw. 3 is the default for an M3 screw. 
+setScrewCount        = 0;          // The number of set screws/nuts to render, spaced evenly around the shaft 
+setScrewDiameter     = 2;          // The diameter of the set screw. 3 is the default for an M3 screw. 
 setScrewTrap         = [5.4, 2.3]; // Size [indiameter, thickness] of set screw nut. The depth is set automatically.
 setScrewNutDiameter  = 5.4;        // The "diameter" of the captive nut, from flat to flat (the "in-diameter")
 setScrewNutThickness = 2.3;        // The thickness of the captive nut
@@ -262,6 +263,8 @@ servoNutTrap         = [4,1.6];    // Size [indiameter, depth] of servo arm capt
 
 outerNutTrap         = [12.5,0];   // Size [indiameter, depth] of a captive nut, or 0 (any) for none.
 
+counterBoreBottomThickness  = 2;   // The thickness of the counter bore's bottom
+throughHoleDiameter         = 2.2; // The through hole diameter for the counter bore
 
 // Quality Parameters: 
 

@@ -1,6 +1,10 @@
 # Highly Configurable Wheel
 A highly customizable wheel STL generator, with multiple tread and spoke patters, suitable for robotics projects and home printing. Create your own version using the customizer at https://www.thingiverse.com/thing:21486
 
+Note this is a version modified to cater for Parallax Cont Servos:
+
+![alt tag](robowheel.png)
+
 ## Table of Contents
 - [Summary](#summary)
 - [Instructions](#instructions)
