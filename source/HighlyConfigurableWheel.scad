@@ -245,8 +245,8 @@ chamferOnly          = false; // Set to true to use chamfers (straight 45-degree
 
 hexbore              = false;      // Make the bore a hex shaft vs a circle 
 // 3F 25-tooth servo spline
-shaftDiameter        = 5.0;          // The diameter of the motor shaft
-shaftFlatDiameter    = 5.0;          // The diameter of the motor shaft at the flat, or shaftDiameter for no flat.
+shaftDiameter        = 5.2;          // The diameter of the motor shaft
+shaftFlatDiameter    = 5.2;          // The diameter of the motor shaft at the flat, or shaftDiameter for no flat.
 
 setScrewCount        = 0;          // The number of set screws/nuts to render, spaced evenly around the shaft 
 setScrewDiameter     = 2;          // The diameter of the set screw. 3 is the default for an M3 screw. 

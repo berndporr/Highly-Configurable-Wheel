@@ -5,6 +5,8 @@ Note this is a version modified to cater for Parallax Cont Servos:
 
 ![alt tag](robowheel.png)
 
+with a 3F 25-tooth servo spline.
+
 ## Table of Contents
 - [Summary](#summary)
 - [Instructions](#instructions)
